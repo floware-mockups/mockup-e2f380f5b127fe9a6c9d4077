@@ -1,0 +1,271 @@
+{
+  "title": "Catalogo dei corsi interni",
+  "description": "Consulta i corsi di formazione, le sessioni in programma e la disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi disponibili con docente, date e posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni in programma",
+          "value": "6"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Dati in pratica",
+          "Competenze digitali",
+          "Vela Neri",
+          "15/06/2026",
+          "5"
+        ],
+        [
+          "Accoglienza efficace",
+          "Servizi",
+          "Nubi Serra",
+          "18/06/2026",
+          "7"
+        ],
+        [
+          "Progetti agili",
+          "Organizzazione",
+          "Timo Valli",
+          "22/06/2026",
+          "4"
+        ],
+        [
+          "Archivi ordinati",
+          "Gestione documentale",
+          "Lina Rosi",
+          "25/06/2026",
+          "6"
+        ],
+        [
+          "Riunioni produttive",
+          "Comunicazione",
+          "Miro Fabbri",
+          "29/06/2026",
+          "9"
+        ],
+        [
+          "Strumenti digitali",
+          "Competenze digitali",
+          "Dori Lume",
+          "02/07/2026",
+          "3"
+        ],
+        [
+          "Lavorare in squadra",
+          "Organizzazione",
+          "Pavo Sarti",
+          "06/07/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-sessioni",
+      "title": "Sessioni in programma",
+      "description": "Elenco delle edizioni formative con data, sede e capienza.",
+      "metrics": [
+        {
+          "label": "Sessioni",
+          "value": "8"
+        },
+        {
+          "label": "Posti totali",
+          "value": "72"
+        },
+        {
+          "label": "Aule coinvolte",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Data",
+        "Orario",
+        "Sede",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "12/06/2026",
+          "09:00–12:00",
+          "Aula Lume",
+          "8"
+        ],
+        [
+          "Dati in pratica",
+          "15/06/2026",
+          "09:30–12:30",
+          "Sala Vela",
+          "5"
+        ],
+        [
+          "Accoglienza efficace",
+          "18/06/2026",
+          "14:00–17:00",
+          "Aula Nubi",
+          "7"
+        ],
+        [
+          "Progetti agili",
+          "22/06/2026",
+          "09:00–13:00",
+          "Sala Timo",
+          "4"
+        ],
+        [
+          "Archivi ordinati",
+          "25/06/2026",
+          "09:00–12:00",
+          "Aula Lume",
+          "6"
+        ],
+        [
+          "Riunioni produttive",
+          "29/06/2026",
+          "14:00–17:00",
+          "Sala Vela",
+          "9"
+        ],
+        [
+          "Strumenti digitali",
+          "02/07/2026",
+          "09:30–12:30",
+          "Aula Nubi",
+          "3"
+        ],
+        [
+          "Lavorare in squadra",
+          "06/07/2026",
+          "09:00–12:00",
+          "Sala Timo",
+          "5"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Data",
+        "Orario",
+        "Sede",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Docenti interni e ambiti formativi di riferimento.",
+      "metrics": [
+        {
+          "label": "Docenti disponibili",
+          "value": "8"
+        },
+        {
+          "label": "Ambiti coperti",
+          "value": "5"
+        },
+        {
+          "label": "Corsi associati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Nome docente",
+        "Ambito",
+        "Corsi assegnati",
+        "Prossima sessione"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "Scrittura chiara",
+          "12/06/2026"
+        ],
+        [
+          "Vela Neri",
+          "Competenze digitali",
+          "Dati in pratica",
+          "15/06/2026"
+        ],
+        [
+          "Nubi Serra",
+          "Servizi",
+          "Accoglienza efficace",
+          "18/06/2026"
+        ],
+        [
+          "Timo Valli",
+          "Organizzazione",
+          "Progetti agili",
+          "22/06/2026"
+        ],
+        [
+          "Lina Rosi",
+          "Gestione documentale",
+          "Archivi ordinati",
+          "25/06/2026"
+        ],
+        [
+          "Miro Fabbri",
+          "Comunicazione",
+          "Riunioni produttive",
+          "29/06/2026"
+        ],
+        [
+          "Dori Lume",
+          "Competenze digitali",
+          "Strumenti digitali",
+          "02/07/2026"
+        ],
+        [
+          "Pavo Sarti",
+          "Organizzazione",
+          "Lavorare in squadra",
+          "06/07/2026"
+        ]
+      ],
+      "form": [
+        "Nome docente",
+        "Ambito",
+        "Corsi assegnati",
+        "Prossima sessione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
